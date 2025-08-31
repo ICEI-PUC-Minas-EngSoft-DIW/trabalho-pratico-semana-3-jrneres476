@@ -1,3 +1,68 @@
-body {
-    background-color: aquamarine;
+header{
+    background-color: blueviolet;
+    padding: 10px;
+    display: flex;
+    gap: 20px;
 }
+
+.menu-principal ul {
+  list-style: none;              
+  display: flex;                  
+  justify-content: flex-start;    
+  gap: 20px;                      
+}
+
+.menu-principal a {
+  color: aliceblue;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.conteudo{
+    display:flex;
+    padding: 10px;
+    background-color: rgb(183, 135, 227);
+}
+.sobre{
+    background-color: antiquewhite;
+    text-align: center;
+    padding: 10px;
+}
+
+article{
+    padding: 10px;  
+}
+
+.imagem-artigo{
+    display: flex;
+}
+p{
+    text-align: justify;
+}
+footer{
+    text-align: center;
+    background-color: #666;
+    padding: 10px; 
+    color: aliceblue;
+    text-decoration: none;
+}
+footer p{
+    text-align: center;
+    align-items: center;
+}
+
+footer ul {
+    align-items: center;
+    list-style: none;              
+    display: flex;                 
+    justify-content: flex-start;    
+    gap: 20px;                      
+}
+
+footer a{
+    align-items: center;
+    color: aliceblue;
+    text-decoration: none;
+    font-weight: bold;
+}
+
